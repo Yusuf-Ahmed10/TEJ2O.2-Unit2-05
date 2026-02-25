@@ -5,7 +5,6 @@
  * This program tells the temperature in Kelvin
 */
 
-
 let temperature: number
 
 basic.clearScreen()
@@ -15,10 +14,9 @@ basic.pause(1000)
 
 input.onButtonPressed(Button.A, function () {
     temperature = input.temperature()
-    basic.showString('The temperature is' + (temperature + 273.15) + ' K')
+    basic.showString('The temperature is:' + (temperature + 273.15) + ' K')
     temperature = Math.round(temperature)
     basic.clearScreen()
     basic.showIcon(IconNames.Happy)
     basic.pause(1000)
 })
-
