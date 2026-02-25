@@ -11,10 +11,10 @@ basic.clearScreen()
 basic.showIcon(IconNames.Happy)
 basic.pause(1000)
 
-
 input.onButtonPressed(Button.A, function () {
     temperature = input.temperature()
-    basic.showString('The temperature is:' + (temperature + 273.15) + ' K')
+    basic.clearScreen()
+    basic.showString('The temperature is: ' + (temperature + 273.15) + ' K')
     temperature = Math.round(temperature)
     basic.clearScreen()
     basic.showIcon(IconNames.Happy)
